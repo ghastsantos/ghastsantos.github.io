@@ -52,42 +52,46 @@
     </section>
     <section id="work" class="band" aria-labelledby="work-title">
       <div class="for-work">
-        <h2 id="work-title">Minha trajetória no Feez</h2>
-        <p>Entrei no IM Grupo em agosto de 2025 como desenvolvedor full stack. Ajudei a construir o Feez, um SaaS que reúne a operação de uma clínica, do primeiro contato ao pagamento.</p><p>Desde março de 2026, também defino as prioridades do produto e coordeno as entregas da equipe. Como Product Engineer, desenvolvo interfaces, APIs e recursos de IA que as clínicas usam no dia a dia.</p>
+        <h2 id="work-title">O que construí no Feez</h2>
+        <p>Entrei no IM Grupo em agosto de 2025 e ajudei a criar a primeira versão do Feez. Meu trabalho vai da campanha que atrai um paciente à clínica até o cálculo do valor que o profissional recebe pelo atendimento.</p><p>Desde março de 2026, também defino as prioridades do produto e coordeno as entregas da equipe. Como Product Engineer, desenvolvo as interfaces, os serviços e as integrações que conectam essas etapas.</p>
         <a href="https://www.feez.com.br/" target="_blank" rel="noopener noreferrer">Conhecer o Feez</a>
       </div>
       <div class="cases">
         <details open>
-          <summary><span>Engenharia</span><strong>Desenvolvimento com agentes de IA</strong></summary>
-          <div><p>Uso Spec-Driven Development (SDD) para orientar agentes de IA. Descrevo o comportamento esperado e as exceções na especificação, acompanho a implementação e confiro o resultado com testes de integração e de ponta a ponta. Em homologação, testo também as mudanças dos outros desenvolvedores antes de coordenar o deploy.</p></div>
+          <summary><span>Prontuário</span><strong>Transcrição e resumo de consultas com IA</strong></summary>
+          <div><p>Desenvolvi um fluxo que transcreve a consulta presencial e usa IA para preparar um resumo clínico e um rascunho de orientações ao paciente. O profissional revisa os dois textos no prontuário e decide o que compartilhar.</p></div>
         </details>
         <details>
-          <summary><span>Produto</span><strong>Como uma regra de negócio vira código</strong></summary>
-          <div><p>Um paciente responde a um lembrete no instante em que outro está prestes a sair. Qual ação tem prioridade? No Feez, corrigi esse fluxo para que o sistema confira se a sequência de mensagens ainda está ativa antes de enviar o próximo contato.</p></div>
+          <summary><span>CRM</span><strong>Sugestões de contato para pacientes sem retorno</strong></summary>
+          <div><p>Criei uma linha do tempo para cada paciente e indicadores de retenção para a clínica. Todos os dias, a IA sugere quem contatar e qual ação tomar. A equipe pode aceitar ou descartar cada sugestão e criar campanhas para grupos de pacientes que deixaram de voltar.</p></div>
         </details>
         <details>
-          <summary><span>IA aplicada</span><strong>Sugestões de ação e atendimento assistido</strong></summary>
-          <div><p>Desenvolvi sugestões de próxima ação no CRM que a equipe pode aceitar ou descartar. Também trabalhei em um assistente que usa a central de ajuda para responder dúvidas e indica quando encaminhar a conversa para atendimento humano.</p></div>
+          <summary><span>Marketing</span><strong>Do modelo no Figma à campanha no Meta Ads</strong></summary>
+          <div><p>Criei um gerador de anúncios a partir de modelos do Figma. A IA adapta o texto ao espaço de cada peça. A clínica visualiza as opções, escolhe os formatos e ajusta o orçamento da campanha dentro do Feez.</p></div>
         </details>
         <details>
-          <summary><span>CRM</span><strong>Acompanhamento de leads e retornos</strong></summary>
-          <div><p>Conectei a captação de leads ao acompanhamento comercial. Implementei lembretes e sequências de contato que levam em conta remarcações e respostas, para que a automação respeite a decisão do paciente.</p></div>
+          <summary><span>Financeiro</span><strong>Cálculo de repasses e extratos por profissional</strong></summary>
+          <div><p>Integrei os atendimentos realizados e os pagamentos dos convênios ao cálculo dos repasses. A clínica consegue conferir quais atendimentos entraram na conta, quanto foi descontado e o valor líquido de cada profissional. O demonstrativo pode ser exportado em PDF ou Excel.</p></div>
         </details>
         <details>
-          <summary><span>Marketing</span><strong>Da ideia da campanha ao anúncio</strong></summary>
-          <div><p>Integrei a criação de campanhas ao Meta Ads e desenvolvi um fluxo com IA para sugerir conteúdo. Trabalhei na validação das respostas e no ajuste dos textos ao espaço disponível em cada formato de anúncio.</p></div>
+          <summary><span>Convênios</span><strong>Do agendamento ao faturamento do convênio</strong></summary>
+          <div><p>Conectei a criação de guias ao agendamento da consulta. O Feez aponta os dados que faltam e reúne as guias em um arquivo no padrão TISS, pronto para a clínica enviar à operadora.</p></div>
         </details>
         <details>
-          <summary><span>Pagamentos</span><strong>Cobrança sem duplicidade em novas tentativas</strong></summary>
-          <div><p>Trabalhei com boletos, assinaturas e conciliação de pagamentos. Implementei cobranças idempotentes para que uma nova tentativa, após falha de rede, não gere outro débito pela mesma operação.</p></div>
+          <summary><span>Agenda</span><strong>Sincronização com Google Agenda e Outlook</strong></summary>
+          <div><p>Integrei os calendários dos profissionais à agenda da clínica. Quando alguém muda uma consulta no Google Agenda ou no Outlook, o Feez confere a disponibilidade antes de remarcar, sem exigir que a recepção repita a alteração.</p></div>
         </details>
         <details>
-          <summary><span>Operação</span><strong>Agenda, atendimento e prontuário</strong></summary>
-          <div><p>Desenvolvi fluxos que conectam agenda, sala de espera e prontuário. A equipe pode reservar um horário antes de definir o atendimento e completar essa informação ao longo da jornada, sem refazer o agendamento.</p></div>
+          <summary><span>Documentos</span><strong>Anamnese online e assinatura digital</strong></summary>
+          <div><p>Criei um fluxo para o paciente preencher e assinar a ficha de anamnese online. Também implementei a assinatura de documentos com certificado digital ICP-Brasil e o envio dos arquivos assinados pelo WhatsApp.</p></div>
         </details>
         <details>
-          <summary><span>Arquitetura</span><strong>Migração gradual para microsserviços</strong></summary>
-          <div><p>Criei um gerador de serviços com uma estrutura comum para testes e integração contínua. Na migração do monólito, trabalhei nas interfaces entre serviços e nas adaptações do produto para usar os novos fluxos.</p></div>
+          <summary><span>Arquitetura</span><strong>Gerador de microsserviços para a equipe</strong></summary>
+          <div><p>Durante a migração do monólito, criei um gerador que já entrega a estrutura do novo serviço com testes e integração contínua configurados. A equipe pode começar pela lógica do produto. Também adaptei o frontend para usar os serviços à medida que cada módulo migrava.</p></div>
+        </details>
+        <details>
+          <summary><span>Engenharia</span><strong>Como entrego software com agentes de IA</strong></summary>
+          <div><p>Uso Spec-Driven Development (SDD) para orientar agentes de IA com regras de negócio e critérios de aceite. Escrevo testes de integração e de ponta a ponta, valido as mudanças da equipe em homologação e coordeno os deploys em produção.</p></div>
         </details>
       </div>
     </section>

@@ -52,42 +52,46 @@
     </section>
     <section id="work" class="band" aria-labelledby="work-title">
       <div class="for-work">
-        <h2 id="work-title">Building Feez from day one</h2>
-        <p>I joined IM Grupo in August 2025 as a full-stack developer. I helped build Feez, a SaaS platform that brings a clinic’s daily work together, from the first inquiry to payment.</p><p>In March 2026, I took on product prioritization and release coordination. As a Product Engineer, I build the interfaces, APIs and AI features that clinics use every day.</p>
+        <h2 id="work-title">What I built at Feez</h2>
+        <p>I joined IM Grupo in August 2025 and helped build Feez from day one. My work connects the different parts of running a clinic, from the ad that brings in a patient to the payout for the clinician who sees them.</p><p>In March 2026, I took on product prioritization and release coordination. As a Product Engineer, I still build the interfaces, services and integrations that tie these workflows together.</p>
         <a href="https://www.feez.com.br/" target="_blank" rel="noopener noreferrer">Explore Feez</a>
       </div>
       <div class="cases">
         <details open>
-          <summary><span>Engineering</span><strong>Building with AI coding agents</strong></summary>
-          <div><p>I use Spec-Driven Development (SDD) to guide AI coding agents. I spell out the expected behavior and edge cases, follow the implementation and verify the results with integration and end-to-end tests. I also test the team’s changes in staging before coordinating the production release.</p></div>
+          <summary><span>Patient records</span><strong>AI transcription and visit summaries</strong></summary>
+          <div><p>I built a workflow that transcribes in-person visits and uses AI to draft a clinical summary and instructions for the patient. Clinicians review both drafts in the patient record and decide what to share.</p></div>
         </details>
         <details>
-          <summary><span>Product</span><strong>Turning a business rule into code</strong></summary>
-          <div><p>A patient replies just as the next reminder is about to go out. Which action takes priority? I fixed the workflow so that Feez checks whether the message sequence is still active before sending another reminder.</p></div>
+          <summary><span>CRM</span><strong>AI suggestions for re-engaging patients</strong></summary>
+          <div><p>I built a patient timeline and retention metrics for the CRM. Each day, AI suggests who to contact and what to do next. Staff can accept or dismiss each suggestion and create targeted campaigns for patients who haven’t returned.</p></div>
         </details>
         <details>
-          <summary><span>Applied AI</span><strong>Next steps and support with human oversight</strong></summary>
-          <div><p>I built CRM suggestions that staff can accept or dismiss. I also worked on a support assistant that answers questions from help center material and identifies when to hand a conversation to a person.</p></div>
+          <summary><span>Marketing</span><strong>From Figma templates to Meta Ads campaigns</strong></summary>
+          <div><p>I built an ad generator that uses Figma templates and AI to tailor the copy to the space available in each layout. Clinics can preview the ads, select formats and adjust the campaign budget directly in Feez.</p></div>
         </details>
         <details>
-          <summary><span>CRM</span><strong>Lead management and follow-ups</strong></summary>
-          <div><p>I connected lead capture to the sales pipeline. I built reminders and follow-up sequences that account for rescheduled appointments and incoming replies, so the automation respects the patient’s decision.</p></div>
+          <summary><span>Finance</span><strong>Payout calculations and statements by clinician</strong></summary>
+          <div><p>I connected completed visits and insurance payments to the payout calculation. Clinics can trace each clinician’s net pay back to the visits and deductions behind it, then export the statement as a PDF or Excel file.</p></div>
         </details>
         <details>
-          <summary><span>Marketing</span><strong>From campaign brief to ad creative</strong></summary>
-          <div><p>I integrated the campaign editor with Meta Ads and built a workflow for AI-generated copy. I added checks for model responses and fitted the copy to the space available in each ad format.</p></div>
+          <summary><span>Insurance</span><strong>From booking a visit to preparing a claim</strong></summary>
+          <div><p>I connected claim forms to appointment booking. Feez flags missing information and groups the forms into a file that follows Brazil’s TISS standard, ready for the clinic to submit to the insurer.</p></div>
         </details>
         <details>
-          <summary><span>Payments</span><strong>Billing that is safe to retry</strong></summary>
-          <div><p>I worked on payment slips, subscriptions and reconciliation. I made billing operations idempotent so a retry after a network failure does not charge for the same operation twice.</p></div>
+          <summary><span>Scheduling</span><strong>Google Calendar and Outlook sync</strong></summary>
+          <div><p>I integrated clinicians’ calendars with the clinic’s schedule. When someone moves an appointment in Google Calendar or Outlook, Feez checks availability before rescheduling it, saving reception staff from entering the change twice.</p></div>
         </details>
         <details>
-          <summary><span>Operations</span><strong>Scheduling and patient records</strong></summary>
-          <div><p>I connected scheduling, the waiting room and patient records. Staff can reserve a time slot before choosing the type of visit, then fill in the details later without booking the appointment again.</p></div>
+          <summary><span>Documents</span><strong>Online intake forms and digital signatures</strong></summary>
+          <div><p>I built a workflow for patients to complete and sign intake forms online. I also implemented signing with ICP-Brasil digital certificates and sharing signed documents through WhatsApp.</p></div>
         </details>
         <details>
-          <summary><span>Architecture</span><strong>An incremental move to microservices</strong></summary>
-          <div><p>I built a generator that gives services a common starting point for tests and continuous integration. During the migration from a monolith, I worked on service interfaces and adapted existing product flows to use them.</p></div>
+          <summary><span>Architecture</span><strong>A microservice generator for the team</strong></summary>
+          <div><p>As we moved away from a monolith, I built a generator that sets up each service with a common project structure, tests and continuous integration checks. I also updated the frontend to use the new services as each module moved over.</p></div>
+        </details>
+        <details>
+          <summary><span>Engineering</span><strong>How I ship software with AI coding agents</strong></summary>
+          <div><p>I use Spec-Driven Development (SDD) to turn business rules into instructions and acceptance criteria for coding agents. I verify the results with automated tests, check the team’s work in staging and coordinate production releases.</p></div>
         </details>
       </div>
     </section>
